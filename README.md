@@ -18,3 +18,7 @@ python scripts/validate_results.py 2>&1 | tee logs/validation.log
 ```
 
 The upstream checkout, virtual environment, caches, and model weights are intentionally ignored. This project does not train or tune a model and does not reproduce QQP, SQuAD, commercial APIs, the user study, or the paper's full historical model matrix.
+
+## Legacy extraction follow-up
+
+The bounded legacy audit tried Python 3.9, 3.8, and 3.10 with three historically motivated dill/NumPy combinations. All failed on the old serialized `CodeType` signature, so no portable JSONL was created and model inference remains blocked. See `LEGACY_EXTRACTION.md` and `environment/legacy_compatibility_matrix.csv`.

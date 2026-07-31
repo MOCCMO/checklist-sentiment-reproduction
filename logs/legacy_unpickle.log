@@ -1,0 +1,14 @@
+Official suite: upstream/checklist/release_suites/sentiment_suite.pkl
+Upstream commit: 4e6e5e33a26f30c20ed602b2050f6c73e123cc23
+Pickle SHA-256: 816d663795d6776be14ae2702570192e9f7dede5fa165f9ba997cef5d2fa2a0b
+
+Attempt 1: CPython 3.9.23, checklist 0.0.11 source, dill 0.3.1.1, numpy 1.19.5, munch 2.5.0, pycountry 20.7.3; spaCy not installed.
+Result: TypeError: an integer is required (got type bytes)
+
+Attempt 2: CPython 3.8.20, checklist 0.0.11 source, dill 0.3.3, numpy 1.19.5, munch 2.5.0, pycountry 20.7.3; spaCy not installed.
+Result: TypeError: an integer is required (got type bytes)
+
+Attempt 3: CPython 3.10.18, checklist 0.0.11 source, dill 0.3.9, numpy 1.23.5, munch 2.5.0, pycountry 20.7.3; spaCy not installed.
+Result: TypeError: 'bytes' object cannot be interpreted as an integer
+
+The error signature is consistent with a serialized pre-Python-3.8 CodeType constructor. uv does not offer CPython 3.7 in this image. No fourth dependency combination was attempted, and no Python runtime was compiled.

@@ -1,0 +1,13 @@
+{
+  "status": "FAILED",
+  "reason": "All three evidence-backed Python/dependency combinations failed to deserialize the legacy CodeType; no neutral export was created.",
+  "upstream_commit": "4e6e5e33a26f30c20ed602b2050f6c73e123cc23",
+  "pickle_sha256": "816d663795d6776be14ae2702570192e9f7dede5fa165f9ba997cef5d2fa2a0b",
+  "attempt_count": 3,
+  "test_count": null,
+  "case_count": null,
+  "jsonl_exported": false,
+  "python312_isolated_read": false,
+  "remaining_disk_bytes": 29621407744,
+  "next_phase_model_inference_ready": false
+}
