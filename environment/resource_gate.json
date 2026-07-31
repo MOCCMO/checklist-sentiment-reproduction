@@ -1,0 +1,8 @@
+{
+  "cpu_count": 3,
+  "memory_available_bytes": 18399617024,
+  "disk_available_bytes": 24764583936,
+  "python": "3.11.15",
+  "gpu": false,
+  "observed_environment_bytes": 5287750675
+}

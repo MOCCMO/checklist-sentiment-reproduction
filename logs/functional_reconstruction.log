@@ -1,0 +1,26 @@
+{
+  "status": "STOPPED",
+  "archive_classification": "Legacy artifact reproducibility audit",
+  "reproduction_level": "adaptation",
+  "notebook": "notebooks/Sentiment.ipynb",
+  "notebook_sha256": "8c591244736ef5d719866c6d95fdad704fc1169ad8cdb4ade23f078eea7e65d9",
+  "tests_n500": "release_data_extracted/release_data/sentiment/tests_n500",
+  "tests_n500_sha256": "8c8820b6031c78278cc6fddcf122e4c1975576e74ff31f9866f4241b12c805ab",
+  "official_bert_predictions": "release_data_extracted/release_data/sentiment/predictions/bert",
+  "official_bert_predictions_sha256": "e8d623077eb03130aa67f61ba54867a9920d11244c6f31cbb4e935a568a19690",
+  "upstream_commit": "4e6e5e33a26f30c20ed602b2050f6c73e123cc23",
+  "notebook_test_definitions": 38,
+  "official_text_lines": 87470,
+  "official_prediction_lines": 87470,
+  "prediction_text_count_match": true,
+  "boundaries_recovered": false,
+  "verbatim_alignment_completed": false,
+  "stop_conditions": [
+    "unable_to_explain_test_boundaries",
+    "text_order_cannot_be_recovered_without_saved_suite_sampling_state"
+  ],
+  "evidence": "Notebook cell 90 calls suite.to_raw_file(n=500, seed=1), but per-test sampled indexes and test_ranges live only in the unavailable suite object. Cells 3-5 also depend on an unpublished local Tweets.csv path and historical spaCy parsing state.",
+  "model_downloaded": false,
+  "official_predictions_evaluated": false
+}
+EXIT=2

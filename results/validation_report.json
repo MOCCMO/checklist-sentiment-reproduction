@@ -1,0 +1,82 @@
+{
+  "overall": "FAIL",
+  "reason": "Resource gate and official suite deserialization failure stopped reproduction; no fabricated data.",
+  "counts": {
+    "PASS": 6,
+    "FAIL": 1,
+    "MANUAL_REVIEW_REQUIRED": 2,
+    "SKIPPED": 5
+  },
+  "checks": [
+    {
+      "check": "cloud_resources_recorded",
+      "status": "PASS",
+      "evidence": "environment/cloud_resources.txt"
+    },
+    {
+      "check": "upstream_commit_recorded",
+      "status": "PASS",
+      "evidence": "4e6e5e33a26f30c20ed602b2050f6c73e123cc23"
+    },
+    {
+      "check": "official_suite_load",
+      "status": "FAIL",
+      "evidence": "logs/suite_compatibility_load_error.log"
+    },
+    {
+      "check": "model_revision_pinned",
+      "status": "SKIPPED",
+      "evidence": "environment/model_manifest.json"
+    },
+    {
+      "check": "sst2_hash_fixed",
+      "status": "SKIPPED",
+      "evidence": "data/manifests/sst2_manifest.json"
+    },
+    {
+      "check": "sst2_predictions",
+      "status": "SKIPPED",
+      "evidence": "results/sst2_predictions.csv"
+    },
+    {
+      "check": "checklist_results",
+      "status": "SKIPPED",
+      "evidence": "results/checklist_case_results.csv"
+    },
+    {
+      "check": "label_mapping",
+      "status": "SKIPPED",
+      "evidence": "model download step not reached"
+    },
+    {
+      "check": "requirements_exact",
+      "status": "PASS",
+      "evidence": "requirements-lock.txt"
+    },
+    {
+      "check": "cache_not_in_git",
+      "status": "PASS",
+      "evidence": "gitignore and git ls-files audit"
+    },
+    {
+      "check": "venv_not_in_git",
+      "status": "PASS",
+      "evidence": "gitignore and git ls-files audit"
+    },
+    {
+      "check": "file_size_limit",
+      "status": "MANUAL_REVIEW_REQUIRED",
+      "evidence": "requires final git object audit"
+    },
+    {
+      "check": "run_all_strict_mode",
+      "status": "PASS",
+      "evidence": "run_all.sh"
+    },
+    {
+      "check": "scientific_claim_review",
+      "status": "MANUAL_REVIEW_REQUIRED",
+      "evidence": "human review required"
+    }
+  ]
+}
