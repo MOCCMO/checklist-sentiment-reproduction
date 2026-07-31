@@ -1,0 +1,15 @@
+{
+  "commit": "4e6e5e33a26f30c20ed602b2050f6c73e123cc23",
+  "license": "MIT",
+  "checklist_version": "0.0.11",
+  "official_sentiment_archive": "release_suites/sentiment_suite.tar.gz",
+  "archive_sha256": "d546320bd859e04fc3eb5f11b62ca96d7b19b29010b8925843cbfb8722091111",
+  "suite_file": "release_suites/extracted/sentiment_suite.pkl",
+  "suite_sha256": "816d663795d6776be14ae2702570192e9f7dede5fa165f9ba997cef5d2fa2a0b",
+  "official_test_count": null,
+  "official_case_groups": null,
+  "original_load_succeeded": false,
+  "compatibility_load_succeeded": false,
+  "compatibility": "Viewer imports were stubbed without modifying upstream, but the legacy serialized Python code object is incompatible with Python 3.11/3.12.",
+  "tests": []
+}

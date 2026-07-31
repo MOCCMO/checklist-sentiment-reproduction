@@ -1,0 +1,2 @@
+resource gate failed: resolved CPU inference environment exceeds 4 GB
+RUN_ALL_EXIT=1
