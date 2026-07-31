@@ -22,3 +22,5 @@ The upstream checkout, virtual environment, caches, and model weights are intent
 ## Legacy extraction follow-up
 
 The bounded legacy audit tried Python 3.9, 3.8, and 3.10 with three historically motivated dill/NumPy combinations. All failed on the old serialized `CodeType` signature, so no portable JSONL was created and model inference remains blocked. See `LEGACY_EXTRACTION.md` and `environment/legacy_compatibility_matrix.csv`.
+
+The subsequent source-only functional reconstruction audit also stopped: the notebook exposes 38 test definitions, but `tests_n500` does not contain the per-test boundaries and sampled case indexes needed to prove verbatim grouping and order. The project is therefore archived as a **Legacy artifact reproducibility audit**; no official predictions or modern model inference were run. See `FUNCTIONAL_RECONSTRUCTION.md`.

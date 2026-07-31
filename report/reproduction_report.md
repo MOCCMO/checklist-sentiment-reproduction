@@ -31,3 +31,9 @@ SST-2 accuracy、macro F1、MFT/INV/DIR 失败率、capability 排名和 20 个�
 ## 验证
 
 状态计数：{'PASS': 6, 'FAIL': 1, 'MANUAL_REVIEW_REQUIRED': 2, 'SKIPPED': 5}。下一步应制作不执行任意旧 code object 的官方套件数据转换器，或由上游发布安全、版本中立的 JSON artifact，并采用可获得的 CPU-only PyTorch wheel。
+
+## 功能性重建后续审计
+
+后续在 Python 3.12 中仅审计官方 notebook、源代码、`tests_n500` 和 BERT prediction，不再尝试 pickle、dill 或旧 Python。审计识别出 38 项定义（20 MFT、13 INV、5 DIR），官方文本与 prediction 均有 87,470 个逻辑行。然而，发布文本没有测试边界或 case index；生成所需的本地 Tweets.csv、历史 spaCy parsing、随机抽样状态和 suite `test_ranges` 也未发布。因此无法证明测试分组和逐字顺序，触发严格停止条件。
+
+本阶段仅标记为 adaptation；functional reproduction 尚未完成。官方预测评价、DistilBERT 下载、SST-2 和 CheckList 推理均未执行，neutral 标签空间问题也尚未进入可计算阶段。项目归档为 **Legacy artifact reproducibility audit**。
